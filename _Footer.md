@@ -2,7 +2,7 @@
 ## 구성
 <ul>
 <li>
-<a href="">에러 리포트</a>
+<a href="https://github.com/proejct-refrig/swift-refrig-project/wiki/에러-리포트">에러 리포트</a>
 </li>
 <li>
 <a href="">테스트 케이스</a>
