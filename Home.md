@@ -1,1 +1,5 @@
-Welcome to the swift-refrig-project wiki!
+# 우리집에 가면 프로젝트
+## 기술스택
+- swift
+## 최소 호환 기종
+iOS 16
